@@ -8,3 +8,5 @@ Here is the documentation.
 | 2 | 2.14.2022 | Example 2
 
 ![Party!](https://github.com/cfinn-purcella/user-assistance-carey/blob/main/93cce8602bfe66c1cd15a316a047b1d9.jpeg)
+
+[cfinn-purcella@suncommunities.com](mailto:cfinn-purcella@suncommunities.com)
